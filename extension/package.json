@@ -1,0 +1,62 @@
+{
+  "name": "vibe-coder",
+  "displayName": "Vibe Coder",
+  "description": "AI-powered code generation and expert help in your sidebar",
+  "version": "0.1.0",
+  "publisher": "vibe-coder",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "vibe-coder",
+          "title": "Vibe Coder",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "vibe-coder": [
+        {
+          "type": "webview",
+          "id": "vibe-coder.sidebarView",
+          "name": "Vibe Coder"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "vibe-coder.openPreview",
+        "title": "Vibe Coder: Open Preview"
+      },
+      {
+        "command": "vibe-coder.startLiveShare",
+        "title": "Vibe Coder: Start Expert Session"
+      }
+    ]
+  },
+  "extensionDependencies": [
+    "ms-vsliveshare.vsliveshare"
+  ],
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.25",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^2.32.0",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,39 @@
+╔══════════════════════════════════════════════════════════╗
+║            VIBE CODER - RESTART CHEATSHEET               ║
+╚══════════════════════════════════════════════════════════╝
+
+📍 PROJECT LOCATION
+/Users/hassan/vibe-coder/
+
+🚀 START WEBAPP (DO THIS FIRST!)
+cd /Users/hassan/vibe-coder/webapp
+npm run dev
+
+Wait for: ✓ Ready on http://localhost:3001
+
+🎯 OPEN IN VS CODE
+1. Open VS Code
+2. Click purple gradient icon (left sidebar)
+3. Type prompt → Press ⌘+Enter
+
+🔑 API KEY
+File: /Users/hassan/vibe-coder/webapp/.env
+Key: AIzaSyCfAN6UOjWSeIZYi3N957uE5X-r18Q__Es
+Model: Gemini 2.5 Flash
+
+💡 QUICK COMMANDS
+Start:  cd /Users/hassan/vibe-coder/webapp && npm run dev
+Stop:   Ctrl+C (in terminal)
+Reload: ⌘+Shift+P → "Reload Window"
+
+📚 DOCS
+- QUICK_REFERENCE.md → After restart guide
+- README.md          → Full documentation
+- QUICKSTART.md      → 5-minute setup
+
+🆘 TROUBLESHOOTING
+"Cannot connect" → Start webapp (npm run dev)
+"No icon"        → Reload VS Code window
+"API error"      → Check .env file
+
+✅ THAT'S IT! Keep the terminal running and code with AI! 🎉
